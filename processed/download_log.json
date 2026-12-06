@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T13:03:54.813906-03:00",
-    "docs_totales": 12,
-    "progs_encontradas": 5,
-    "redesps_encontrados": 7,
-    "descargados": []
-  },
-  {
     "timestamp": "2026-11-05T13:17:56.048564-03:00",
     "docs_totales": 12,
     "progs_encontradas": 5,
@@ -223,6 +216,13 @@
   },
   {
     "timestamp": "2026-12-05T13:54:32.655993-03:00",
+    "docs_totales": 12,
+    "progs_encontradas": 5,
+    "redesps_encontrados": 7,
+    "descargados": []
+  },
+  {
+    "timestamp": "2026-12-06T13:54:12.540224-03:00",
     "docs_totales": 12,
     "progs_encontradas": 5,
     "redesps_encontrados": 7,
