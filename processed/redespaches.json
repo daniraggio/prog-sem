@@ -9915,5 +9915,360 @@
       "importacion": 21.3,
       "bombeo": 2.15325
     }
+  },
+  "50": {
+    "archivo_origen": "redespacho_20261209.xls",
+    "num_semana": 50,
+    "fecha_emision": "2026-12-09T19:05:09",
+    "motivos": [
+      "MENOR DEMANDA",
+      "MAYOR DISPONIBILIDAD DE YACYRETÁ POR MENOR TOMA DE PARAGUAY"
+    ],
+    "fechas_dias": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "balance_diario_gwh": {
+      "DEMANDA+BOMBEO": [
+        null,
+        null,
+        429.63339,
+        424.32705,
+        431.5848,
+        394.50773,
+        371.49584999999996
+      ],
+      "TÉRMICO": [
+        null,
+        null,
+        192.07978,
+        191.83769,
+        197.18694,
+        172.36045000000001,
+        156.45894
+      ],
+      "NUCLEAR": [
+        null,
+        null,
+        33.36,
+        33.36,
+        33.36,
+        33.36,
+        33.36
+      ],
+      "HIDRÁULICO": [
+        null,
+        null,
+        125.94762,
+        132.49335,
+        142.20485,
+        112.28730999999999,
+        111.09593
+      ],
+      "RENOVABLE": [
+        null,
+        null,
+        74.946,
+        63.336,
+        55.533,
+        73.2,
+        67.281
+      ],
+      "IMPORTACIÓN": [
+        null,
+        null,
+        3.3,
+        3.3,
+        3.3,
+        3.3,
+        3.3
+      ],
+      "EXPORTACIÓN TOTAL": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "hidro_centrales_mwh": {
+      "ALICURÁ": [
+        null,
+        null,
+        8500.0,
+        9000.0,
+        9000.0,
+        2000.0,
+        2000.0
+      ],
+      "PIEDRA": [
+        null,
+        null,
+        6023.01,
+        8000.0,
+        7000.0,
+        4560.0,
+        4970.08
+      ],
+      "PICHI LEUFU": [
+        null,
+        null,
+        960.0,
+        1568.6274509803923,
+        1372.5490196078433,
+        960.0,
+        960.0
+      ],
+      "CHOCÓN": [
+        null,
+        null,
+        3095.31,
+        7000.0,
+        15000.0,
+        2343.6,
+        2343.6
+      ],
+      "P.BAND.": [
+        null,
+        null,
+        5800.0,
+        4000.0,
+        6726.24,
+        6726.24,
+        6726.24
+      ],
+      "NIHUILES": [
+        null,
+        null,
+        575.42,
+        1296.0,
+        1296.0,
+        972.0,
+        972.0
+      ],
+      "AGUA DE TORO": [
+        null,
+        null,
+        2272.19,
+        2488.32,
+        2488.32,
+        2488.32,
+        2405.85
+      ],
+      "REYUNOS": [
+        null,
+        null,
+        1040.0,
+        1040.0,
+        1040.0,
+        1040.0,
+        1040.0
+      ],
+      "CABRA CORRAL": [
+        null,
+        null,
+        500.0,
+        500.0,
+        500.0,
+        400.0,
+        400.0
+      ],
+      "RIO GRANDE": [
+        null,
+        null,
+        648.0,
+        648.0,
+        648.0,
+        0.0,
+        0.0
+      ],
+      "SALTO GRANDE": [
+        null,
+        null,
+        20400.0,
+        20400.0,
+        20400.0,
+        20400.0,
+        20400.0
+      ],
+      "YACYRETÁ": [
+        null,
+        null,
+        54000.0,
+        54000.0,
+        54000.0,
+        52000.0,
+        50000.0
+      ],
+      "FUTALEUFÚ": [
+        null,
+        null,
+        4562.18,
+        4562.18,
+        4562.18,
+        4562.18,
+        4562.18
+      ],
+      "AMEGHINO": [
+        null,
+        null,
+        240.0,
+        240.0,
+        240.0,
+        240.0,
+        240.0
+      ]
+    },
+    "combustibles": {
+      "Gas (Dam3)": {
+        "dias": [
+          null,
+          null,
+          37691.81,
+          37564.3,
+          38531.990000000005,
+          33586.86,
+          30654.44
+        ],
+        "total": 178029.40000000002,
+        "unidad": "Dam³"
+      },
+      "GO": {
+        "dias": [
+          null,
+          null,
+          123.84,
+          126.24,
+          137.47,
+          73.18,
+          30.46
+        ],
+        "total": 491.18999999999994,
+        "unidad": "m³"
+      },
+      "FO": {
+        "dias": [
+          null,
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 0.0,
+        "unidad": "Ton"
+      },
+      "CM": {
+        "dias": [
+          null,
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 0.0,
+        "unidad": "Ton"
+      }
+    },
+    "cotas_previstas": {
+      "ALICURÁ": {
+        "cota": 701.825753876549,
+        "comentario": null
+      },
+      "PIEDRA": {
+        "cota": 591.4026115051095,
+        "comentario": null
+      },
+      "CHOCÓN": {
+        "cota": 380.0297528416015,
+        "comentario": null
+      },
+      "P.BAND.": {
+        "cota": 419.8462018875793,
+        "comentario": null
+      },
+      "NIHUIL (Hm3)": {
+        "cota": 1262.4206862068963,
+        "comentario": null
+      },
+      "TORO (Hm3)": {
+        "cota": 1310.6206833333329,
+        "comentario": null
+      },
+      "R.GRANDE": {
+        "cota": 874.0001557223264,
+        "comentario": null
+      },
+      "C.CORRAL": {
+        "cota": null,
+        "comentario": null
+      },
+      "FUTALEUFÚ": {
+        "cota": 483.8977772305631,
+        "comentario": null
+      },
+      "AMEGUINO": {
+        "cota": 146.39665120620464,
+        "comentario": null
+      }
+    },
+    "costos_marginales": {
+      "VALLE": {
+        "dias": [
+          null,
+          null,
+          23934.56,
+          23934.56,
+          23934.56,
+          23934.56,
+          23934.56
+        ],
+        "promedio": null
+      },
+      "RESTO": {
+        "dias": [
+          null,
+          null,
+          64579.15,
+          64579.15,
+          64579.15,
+          60923.13,
+          59099.72
+        ],
+        "promedio": null
+      },
+      "PICO": {
+        "dias": [
+          null,
+          null,
+          80951.18,
+          80951.18,
+          80951.18,
+          78717.0,
+          78717.0
+        ],
+        "promedio": null
+      }
+    },
+    "balance_semanal_gwh": {
+      "demanda_bruta": 2907.64815945483,
+      "termico": 1266.925721528855,
+      "hidraulico": 898.6979207758284,
+      "nuclear": 233.62673358154296,
+      "renovable": 479.13560585180113,
+      "importacion": 31.942880410747602,
+      "bombeo": 7.359500000000001,
+      "exportacion": -2.5116952136158943e-05
+    }
   }
 }

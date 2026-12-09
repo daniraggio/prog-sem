@@ -7524,5 +7524,274 @@
       "2026-12-05",
       "2026-12-06"
     ]
+  },
+  "50": {
+    "num_semana": 50,
+    "fecha_emision": "2026-12-09T19:05:09",
+    "motivos": [
+      "MENOR DEMANDA",
+      "MAYOR DISPONIBILIDAD DE YACYRETÁ POR MENOR TOMA DE PARAGUAY"
+    ],
+    "balance": {
+      "termico": {
+        "programado_gwh": 1293.42,
+        "redespachado_gwh": 1266.925721528855,
+        "delta_gwh": -26.49,
+        "delta_pct": -2.0
+      },
+      "hidraulico": {
+        "programado_gwh": 810.41,
+        "redespachado_gwh": 898.6979207758284,
+        "delta_gwh": 88.29,
+        "delta_pct": 10.9
+      },
+      "nuclear": {
+        "programado_gwh": 232.65,
+        "redespachado_gwh": 233.62673358154296,
+        "delta_gwh": 0.98,
+        "delta_pct": 0.4
+      },
+      "renovable": {
+        "programado_gwh": 523.88,
+        "redespachado_gwh": 479.13560585180113,
+        "delta_gwh": -44.74,
+        "delta_pct": -8.5
+      },
+      "importacion": {
+        "programado_gwh": 23.1,
+        "redespachado_gwh": 31.942880410747602,
+        "delta_gwh": 8.84,
+        "delta_pct": 38.3
+      }
+    },
+    "combustibles": {
+      "Gas (Dam3)": {
+        "programado": 257694.0,
+        "redespachado": 178029.4,
+        "delta": -79664.6,
+        "delta_pct": -30.9,
+        "unidad": "Dam³"
+      },
+      "GO": {
+        "programado": 606.0,
+        "redespachado": 491.2,
+        "delta": -114.81,
+        "delta_pct": -18.9,
+        "unidad": "m³"
+      },
+      "FO": {
+        "programado": null,
+        "redespachado": 0.0,
+        "delta": null,
+        "delta_pct": null,
+        "unidad": "Ton"
+      },
+      "CM": {
+        "programado": null,
+        "redespachado": 0.0,
+        "delta": null,
+        "delta_pct": null,
+        "unidad": "Ton"
+      }
+    },
+    "costo_marginal": {
+      "VALLE": {
+        "programado": 51694.24,
+        "redespachado": null,
+        "delta": null,
+        "delta_pct": null
+      },
+      "RESTO": {
+        "programado": 57680.28,
+        "redespachado": null,
+        "delta": null,
+        "delta_pct": null
+      },
+      "PICO": {
+        "programado": 83690.28,
+        "redespachado": null,
+        "delta": null,
+        "delta_pct": null
+      }
+    },
+    "hidro_centrales_mwh": {
+      "ALICURÁ": [
+        null,
+        null,
+        8500.0,
+        9000.0,
+        9000.0,
+        2000.0,
+        2000.0
+      ],
+      "PIEDRA": [
+        null,
+        null,
+        6023.01,
+        8000.0,
+        7000.0,
+        4560.0,
+        4970.08
+      ],
+      "PICHI LEUFU": [
+        null,
+        null,
+        960.0,
+        1568.6274509803923,
+        1372.5490196078433,
+        960.0,
+        960.0
+      ],
+      "CHOCÓN": [
+        null,
+        null,
+        3095.31,
+        7000.0,
+        15000.0,
+        2343.6,
+        2343.6
+      ],
+      "P.BAND.": [
+        null,
+        null,
+        5800.0,
+        4000.0,
+        6726.24,
+        6726.24,
+        6726.24
+      ],
+      "NIHUILES": [
+        null,
+        null,
+        575.42,
+        1296.0,
+        1296.0,
+        972.0,
+        972.0
+      ],
+      "AGUA DE TORO": [
+        null,
+        null,
+        2272.19,
+        2488.32,
+        2488.32,
+        2488.32,
+        2405.85
+      ],
+      "REYUNOS": [
+        null,
+        null,
+        1040.0,
+        1040.0,
+        1040.0,
+        1040.0,
+        1040.0
+      ],
+      "CABRA CORRAL": [
+        null,
+        null,
+        500.0,
+        500.0,
+        500.0,
+        400.0,
+        400.0
+      ],
+      "RIO GRANDE": [
+        null,
+        null,
+        648.0,
+        648.0,
+        648.0,
+        0.0,
+        0.0
+      ],
+      "SALTO GRANDE": [
+        null,
+        null,
+        20400.0,
+        20400.0,
+        20400.0,
+        20400.0,
+        20400.0
+      ],
+      "YACYRETÁ": [
+        null,
+        null,
+        54000.0,
+        54000.0,
+        54000.0,
+        52000.0,
+        50000.0
+      ],
+      "FUTALEUFÚ": [
+        null,
+        null,
+        4562.18,
+        4562.18,
+        4562.18,
+        4562.18,
+        4562.18
+      ],
+      "AMEGHINO": [
+        null,
+        null,
+        240.0,
+        240.0,
+        240.0,
+        240.0,
+        240.0
+      ]
+    },
+    "cotas_previstas": {
+      "ALICURÁ": {
+        "cota": 701.825753876549,
+        "comentario": null
+      },
+      "PIEDRA": {
+        "cota": 591.4026115051095,
+        "comentario": null
+      },
+      "CHOCÓN": {
+        "cota": 380.0297528416015,
+        "comentario": null
+      },
+      "P.BAND.": {
+        "cota": 419.8462018875793,
+        "comentario": null
+      },
+      "NIHUIL (Hm3)": {
+        "cota": 1262.4206862068963,
+        "comentario": null
+      },
+      "TORO (Hm3)": {
+        "cota": 1310.6206833333329,
+        "comentario": null
+      },
+      "R.GRANDE": {
+        "cota": 874.0001557223264,
+        "comentario": null
+      },
+      "C.CORRAL": {
+        "cota": null,
+        "comentario": null
+      },
+      "FUTALEUFÚ": {
+        "cota": 483.8977772305631,
+        "comentario": null
+      },
+      "AMEGUINO": {
+        "cota": 146.39665120620464,
+        "comentario": null
+      }
+    },
+    "fechas_dias": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ]
   }
 }
