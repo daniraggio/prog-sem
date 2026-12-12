@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-09T15:31:16.138214-03:00",
-    "docs_totales": 14,
-    "progs_encontradas": 6,
-    "redesps_encontrados": 8,
-    "descargados": [
-      "psem4626.MDB"
-    ]
-  },
-  {
     "timestamp": "2026-11-10T13:15:25.046789-03:00",
     "docs_totales": 14,
     "progs_encontradas": 6,
@@ -225,6 +216,13 @@
   },
   {
     "timestamp": "2026-12-10T22:17:24.397122-03:00",
+    "docs_totales": 11,
+    "progs_encontradas": 5,
+    "redesps_encontrados": 6,
+    "descargados": []
+  },
+  {
+    "timestamp": "2026-12-11T22:18:14.411192-03:00",
     "docs_totales": 11,
     "progs_encontradas": 5,
     "redesps_encontrados": 6,
