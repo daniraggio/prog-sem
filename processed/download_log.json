@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T13:40:45.464307-03:00",
-    "docs_totales": 12,
-    "progs_encontradas": 5,
-    "redesps_encontrados": 7,
-    "descargados": [
-      "redespacho_20261110.xls"
-    ]
-  },
-  {
     "timestamp": "2026-11-13T12:59:32.135098-03:00",
     "docs_totales": 12,
     "progs_encontradas": 5,
@@ -223,6 +214,13 @@
   },
   {
     "timestamp": "2026-12-12T20:51:32.104850-03:00",
+    "docs_totales": 11,
+    "progs_encontradas": 5,
+    "redesps_encontrados": 6,
+    "descargados": []
+  },
+  {
+    "timestamp": "2026-12-13T20:36:00.441543-03:00",
     "docs_totales": 11,
     "progs_encontradas": 5,
     "redesps_encontrados": 6,
