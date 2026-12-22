@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T13:49:45.377157-03:00",
-    "docs_totales": 12,
-    "progs_encontradas": 5,
-    "redesps_encontrados": 7,
-    "descargados": []
-  },
-  {
     "timestamp": "2026-11-21T12:59:05.245193-03:00",
     "docs_totales": 12,
     "progs_encontradas": 5,
@@ -228,5 +221,12 @@
     "descargados": [
       "psem5226.MDB"
     ]
+  },
+  {
+    "timestamp": "2026-12-22T12:40:34.647909-03:00",
+    "docs_totales": 13,
+    "progs_encontradas": 6,
+    "redesps_encontrados": 7,
+    "descargados": []
   }
 ]
